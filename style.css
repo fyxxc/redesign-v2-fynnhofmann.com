@@ -1,19 +1,19 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Inter:wght@300;400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=Inter:wght@300;400&display=swap');
 
 /* ─── Variables ─────────────────────────────────────────────── */
 
 :root {
-  --white:     #FFFFFF;
-  --gray-50:   #FAFAFA;
-  --gray-100:  #F3F3F3;
-  --gray-200:  #E4E4E4;
-  --gray-300:  #C6C6C6;
-  --gray-400:  #9E9E9E;
-  --gray-500:  #6B6B6B;
-  --gray-700:  #3C3C3C;
-  --black:     #0C0C0C;
+  --white:     #F0F0EF;
+  --gray-50:   #E8E8E6;
+  --gray-100:  #DDDDD9;
+  --gray-200:  #CACACB;  /* subtle separators */
+  --gray-300:  #AEAEAD;
+  --gray-400:  #8C8C8B;
+  --gray-500:  #5F5F5E;
+  --gray-700:  #3A3A39;
+  --black:     #111110;
 
-  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-display: 'Fraunces', Georgia, serif;
   --font-body:    'Inter', system-ui, -apple-system, sans-serif;
 
   --page-padding: clamp(1.5rem, 6vw, 7rem);
@@ -64,7 +64,7 @@ button { font: inherit; border: none; background: none; cursor: pointer; }
   justify-content: space-between;
   align-items: center;
   padding: 1.75rem var(--page-padding);
-  background: rgba(255, 255, 255, 0.88);
+  background: rgba(240, 240, 239, 0.90);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
 }
